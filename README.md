@@ -6,11 +6,7 @@ building darija + french ai for banking and education.
 the models don't speak our language yet. working on it.
 ```
 
-### `// active operations`
-| codename | what it actually is | status |
-|---|---|---|
-| **ARABIZI-BENCH** | first benchmark for bank questions written in Darija Arabizi (`3afak bghit nchouf solde`) | `in progress` |
-| **ORACLE-LEDGER** | talk to a bank database in plain language: SQL agent + FAQ search, with evals in CI | `queued` |
+
 
 ### `// shipped`
 | codename | what it actually is | stack |
