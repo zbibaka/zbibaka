@@ -16,7 +16,7 @@ the models don't speak our language yet. working on it.
 | [**MAITRE-D**](https://github.com/zbibaka/maitre-d) | restaurant reservation system: clients, tables, shifts | Symfony 7 · Docker · PHPUnit |
 | [**VERDANT**](https://github.com/zbibaka/verdant) | greenhouse management: plants, zones, maintenance ops | Django |
 | [**LEDGER-ZERO**](https://github.com/zbibaka/ledger-zero) | personal finance dashboard: income, expenses, savings goals | JavaScript |
-| [Repost Rewind](https://zbibaka.github.io/repost-rewind/) · [Seen](https://zbibaka.github.io/seen/) | apps live on the store | mobile |
+
 
 ### `// stack`
 `python` `sql` `pytorch` `django` `symfony` `javascript` `docker` `git`
