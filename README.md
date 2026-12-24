@@ -9,7 +9,7 @@ the models don't speak our language yet. working on it.
 ###
 
 ### `// Shipped`
-most of the projects are private except some school ones 
+most of the projects are private except some small ones 
 
 
 ### `// stack`
