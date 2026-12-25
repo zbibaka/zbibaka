@@ -8,8 +8,7 @@ building darija + french ai for banking and education.
 the models don't speak our language yet. working on it.
 ###
 
-### `// Shipped`
-most of the projects are private except some small ones 
+
 
 
 ### `// stack`
